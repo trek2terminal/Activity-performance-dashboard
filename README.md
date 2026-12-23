@@ -2,6 +2,10 @@
 
 A browser-based analytics dashboard for exploring smart-meter installation activity. Load an installation report to turn operational records into a clear view of team performance, installation trends, and workload patterns.
 
+## Live demo
+
+[View the live dashboard](https://trek2terminal.github.io/Activity-performance-dashboard/)
+
 ## Why this project exists
 
 Installation data is often delivered as a spreadsheet or export that is difficult to interpret at a glance. Managers may need to manually total records, compare installers, find changes between months, or look for busy periods across teams and subdivisions.
